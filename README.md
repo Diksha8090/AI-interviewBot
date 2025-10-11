@@ -9,7 +9,7 @@ In the project directory, you can run:
 ### `npm start`
 
 Runs the app in the development mode.\
-Open ai-interview-bot-ruddy.vercel.app to view it in your browser.
+Open [ai-interview-bot-ruddy.vercel.app](https://ai-interview-bot-git-main-diksha-sharmas-projects-ca4c2bc6.vercel.app?_vercel_share=ZOtravMHXrWIUAHALWjc4rErGboSi08m) to view it in your browser.
 
 The page will reload when you make changes.\
 You may also see any lint errors in the console.
